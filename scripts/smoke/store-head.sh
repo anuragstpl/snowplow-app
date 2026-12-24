@@ -16,7 +16,12 @@ store_setup() {
   adb shell am start -W -n "$PKG/.MainActivity" >/dev/null
   sleep 12; calm
   connect
+  noads
   nobanner
+}
+# Keeps full-screen ads away during the run: the ad plan thinks one was just shown.
+noads() {
+  js "(()=>{localStorage.setItem('adplan.v1', JSON.stringify({finished:0,sinceLast:0,lastAt:Date.now()+864e5})); return 'no interstitials'})()"
 }
 # Hides the banner (store screenshots show the app, not a test ad).
 nobanner() {

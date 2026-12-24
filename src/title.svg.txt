@@ -1,0 +1,28 @@
+<svg viewBox="0 0 390 440" role="img" aria-label="A small town street at night under falling snow, an orange snowplow with headlights clearing the road past lit houses" preserveAspectRatio="xMidYMax slice" width="100%" height="100%">
+      <rect width="390" height="440" fill="#1B2C4C"></rect>
+      <g fill="#2A3E63"><rect x="20" y="170" width="70" height="110"></rect><path d="M14 172 L55 132 L96 172 Z"></path><rect x="110" y="150" width="90" height="130"></rect><path d="M104 152 L155 110 L206 152 Z"></path><rect x="290" y="180" width="80" height="100"></rect><path d="M284 182 L330 142 L376 182 Z"></path></g>
+      <g fill="#F5C45C"><rect x="34" y="196" width="16" height="18"></rect><rect x="62" y="196" width="16" height="18"></rect><rect x="126" y="178" width="18" height="20"></rect><rect x="166" y="178" width="18" height="20"></rect><rect x="146" y="226" width="18" height="20"></rect><rect x="304" y="204" width="16" height="18"></rect><rect x="340" y="204" width="16" height="18"></rect></g>
+      <g fill="#EAF0FA"><path d="M14 172 L55 132 L96 172 L88 172 L55 140 L22 172 Z"></path><path d="M104 152 L155 110 L206 152 L198 152 L155 118 L112 152 Z"></path><path d="M284 182 L330 142 L376 182 L368 182 L330 150 L292 182 Z"></path></g>
+      <rect x="230" y="130" width="6" height="150" fill="#5B6B86"></rect>
+      <path d="M233 134 L262 134" stroke="#5B6B86" stroke-width="4"></path>
+      <circle cx="262" cy="140" r="7" fill="#FFE7A8"></circle>
+      <path d="M262 146 L232 280 L292 280 Z" fill="#FFE7A8" opacity="0.18"></path>
+      <path d="M0 280 L390 280 L390 440 L0 440 Z" fill="#DDE6F3"></path>
+      <path d="M0 320 L390 320 L390 400 L0 400 Z" fill="#3A4A66"></path>
+      <path d="M190 320 L390 320 L390 400 L190 400 Z" fill="#C9D4E5"></path>
+      <path d="M0 360 H180" stroke="#F5C45C" stroke-width="4" stroke-dasharray="18 14"></path>
+      <path d="M120 330 L60 312 L60 400 L120 390 Z" fill="#FFE7A8" opacity="0.3"></path>
+      <g transform="translate(120 330)">
+        <path d="M60 4 L104 4 L104 54 L60 54 Z" fill="#F57C1F"></path>
+        <rect x="74" y="-26" width="34" height="32" rx="4" fill="#F57C1F"></rect>
+        <rect x="80" y="-20" width="22" height="16" rx="2" fill="#9CC4E8"></rect>
+        <rect x="88" y="-36" width="12" height="8" rx="2" fill="#F5A623"></rect>
+        <path d="M0 0 L40 10 L52 58 L-6 66 Z" fill="#F5C45C" stroke="#1B2C4C" stroke-width="2"></path>
+        <rect x="40" y="20" width="22" height="10" fill="#3A4A66"></rect>
+        <circle cx="72" cy="60" r="13" fill="#1B2C4C"></circle><circle cx="98" cy="60" r="13" fill="#1B2C4C"></circle>
+        <circle cx="62" cy="14" r="5" fill="#FFE7A8"></circle>
+      </g>
+      <g fill="#FFFFFF" opacity="0.85">
+        <circle cx="30" cy="30" r="2.5"></circle><circle cx="80" cy="70" r="2"></circle><circle cx="140" cy="40" r="2.5"></circle><circle cx="200" cy="90" r="2"></circle><circle cx="260" cy="30" r="3"></circle><circle cx="320" cy="80" r="2"></circle><circle cx="360" cy="40" r="2.5"></circle><circle cx="50" cy="120" r="2"></circle><circle cx="230" cy="60" r="2"></circle><circle cx="300" cy="120" r="2.5"></circle><circle cx="180" cy="20" r="2"></circle><circle cx="110" cy="100" r="2"></circle>
+      </g>
+    </svg>

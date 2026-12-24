@@ -1,0 +1,47 @@
+@import "./kit/base.css";
+
+:root {
+  --bg: #16233d;
+  --paper: #1f3050;
+  --line: #34486d;
+  --sand: #101a2e;
+  --ink: #f2f5fb;
+  --muted: #b6c3da;
+  --accent: #f5a623;
+  --accent-dark: #b0730f;
+  --accent-ink: #16233d;
+  --reward: #f5a623;
+  --reward-ink: #16233d;
+  --good: #7fd6a8;
+  --dark: #101a2e;
+  --on-dark: #f2f5fb;
+  --head: "Sora", system-ui, sans-serif;
+  --body: "Sora", system-ui, sans-serif;
+}
+h1, h2, h3 { font-weight: 700; letter-spacing: -0.4px; }
+.btn { border-color: var(--line); background: transparent; color: var(--ink); font-weight: 600; }
+.btn.primary { font-weight: 700; }
+.btn.reward { background: transparent; color: var(--ink); border: 2px solid var(--accent); }
+.icon-btn { background: rgba(22, 35, 61, 0.85); border-color: var(--line); color: var(--ink); }
+.card, .stat, .item { background: var(--paper); border-color: var(--line); color: var(--ink); }
+.title-art { margin: 0 -18px; height: min(440px, 50vh); flex-shrink: 0; }
+.big-title { font-size: 46px; line-height: 1; letter-spacing: -1px; font-weight: 700; }
+.big-title em { color: var(--accent); font-style: normal; display: block; }
+.town { flex: 1; min-height: 0; margin: 10px 0 8px; border-radius: 20px; background: #dde5f0; position: relative; overflow: hidden; touch-action: none; }
+.town canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.town .hint { position: absolute; left: 50%; top: 8px; transform: translateX(-50%); background: rgba(16, 26, 46, 0.88); color: #fff; font-size: 12.5px; font-weight: 600; padding: 5px 10px; border-radius: 8px; pointer-events: none; transition: opacity 0.4s; text-align: center; max-width: 92%; }
+.fuel { width: 74px; text-align: right; font-size: 12px; color: var(--muted); }
+.fuel .timebar { margin-top: 4px; background: var(--line); }
+.fuel .timebar i { background: var(--accent); }
+.goals { display: flex; gap: 6px; flex-shrink: 0; overflow-x: auto; scrollbar-width: none; }
+.goal { flex: 1 0 auto; min-width: 86px; background: var(--paper); border: 2px solid var(--line); border-radius: 10px; padding: 5px 8px; }
+.goal b { display: block; font-size: 13px; font-weight: 700; white-space: nowrap; }
+.goal span { display: block; font-size: 12px; color: var(--muted); white-space: nowrap; }
+.actions { display: flex; gap: 8px; flex-shrink: 0; margin-top: 8px; }
+.actions .btn { min-height: 54px; white-space: nowrap; }
+.actions .btn.primary { font-size: 17px; padding: 0 10px; }
+.actions .salt.on { background: #9cc4e8; color: #16233d; border-color: #9cc4e8; }
+.dawn { border-radius: 20px; padding: 16px; background: linear-gradient(160deg, #f6b26b, #fbe0b9); color: #16233d; }
+.dawn .eyebrow { color: #7a4a12; }
+.dawn h1 { font-size: 32px; line-height: 1.05; margin: 4px 0; }
+.dawn p { margin: 0; color: #3a3550; }

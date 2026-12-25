@@ -1,0 +1,31 @@
+Snowplow Night is a route planning puzzle. It's two in the morning, the snow is falling and the town wakes at six. You drive the snowplow. Plan a route through the streets so the roads that matter most are clear by morning, and be back at the depot before dawn.
+
+HOW IT WORKS
+• Drag from the plow, street by street, to plan your route
+• Each sign shows when its road must be clear: the hospital, the school, the buses, the fire station
+• Every street uses fuel, and the plow has to be home by six
+• Tap Drive the route and watch the plow clear the town
+
+SNOW THAT KEEPS FALLING
+• On heavy snow nights, streets you clear early fill in again
+• Salt a street to keep it clear until morning
+• Blizzards make the planning tighter
+
+MORNING REPORT
+• Find out which priority roads were ready in time
+• See how many roads you cleared and when you got home
+• Coins for every good night
+
+THE GARAGE
+• A wider blade: one pass per street, so every street takes less time
+• A salt spreader: more salt every night
+• A bigger tank: more streets of fuel
+• New towns open up as you go, from Pinecrest to Aspen Gap
+
+FREE, FAIR ADS
+• Free to play, with no in-app purchases
+• A small banner on menu screens only, never while you plan or plow
+• Watch an optional video for a full fuel tank the next night
+• An occasional full-screen ad between nights, never in the first three
+
+A quiet, thoughtful puzzle for a winter evening. No account and no sign-up. Works offline. Your progress stays on your phone.

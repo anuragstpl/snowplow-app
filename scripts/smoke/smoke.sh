@@ -2,7 +2,7 @@
 # Smoke test on an emulator: tonight's map, a planned route, three nights driven with the
 # autopilot, the garage, back to the title.
 PKG=com.anuragstpl.snowplow
-source "$(dirname "$0")/head.sh"
+source "$(dirname "$0")/${SMOKE_HEAD:-head.sh}"
 shot 01-title
 connect
 js "JSON.stringify({banner: getComputedStyle(document.documentElement).getPropertyValue('--banner'), top: getComputedStyle(document.documentElement).getPropertyValue('--top'), text: __g.text().slice(0,60)})"

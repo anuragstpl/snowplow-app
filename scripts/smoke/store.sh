@@ -9,7 +9,7 @@ js "(async()=>{__g.go.title(); await new Promise(r=>setTimeout(r,1500)); return 
 sshot 1-title 1
 js "(async()=>{const r=await __g.autoNight('plan'); await new Promise(r=>setTimeout(r,7500)); return r})()"
 sshot 2-plan 0
-js "__g.autoNight('', true, 3500)"
+js "__g.autoNight('', true, 2300)"
 sshot 3-plowing 0
 js "(async()=>{await new Promise(r=>setTimeout(r,9000)); return __g.text().slice(0,60)})()"
 sshot 4-morning 1
